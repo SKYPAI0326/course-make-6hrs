@@ -23,3 +23,6 @@ credentials*.json
 tmp/
 *.tmp
 *.bak
+
+# Private instructor notes (留存本機，不提交至公開倉庫)
+Make-6hrs-講師口說稿.md
